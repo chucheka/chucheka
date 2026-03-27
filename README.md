@@ -2,7 +2,7 @@
 
 ## I’m **Chike Ucheka** 💻  
 
-### **Senior Software Engineer | FinTech • Distributed Systems • Blockchain**
+### **Senior Software Engineer | FinTech • Blockchain • Distributed Systems **
 
 Experienced in building **secure, scalable, and high-performance systems** in regulated environments.  
 I work at the intersection of **financial systems, backend engineering, and blockchain technologies**, with a strong focus on **reliability, security, and clean architecture**.
@@ -20,7 +20,7 @@ I work at the intersection of **financial systems, backend engineering, and bloc
 |------|----------------|
 | **Backend Engineering** | Java, Go, REST APIs, gRPC, Microservices |
 | **FinTech Systems** | Payments, Ledger Systems, Transaction Processing, Security |
-| **Blockchain** | Smart Contracts, Distributed Ledgers, Web3 Concepts |
+| **Blockchain** | Solidity, Smart Contracts, Distributed Ledgers, Web3 Concepts |
 | **Databases** | PostgreSQL, MySQL, NoSQL, Data Modeling |
 | **Cloud & DevOps** | Azure, Docker, Kubernetes, CI/CD |
 | **Architecture** | Distributed Systems, Event-Driven Design, Clean Architecture |
